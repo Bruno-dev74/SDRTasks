@@ -1,0 +1,11 @@
+/nbproject/private/
+/build/
+/dist/
+*.class
+*.log
+*.tmp
+*.bak
+.env
+.env.local
+Thumbs.db
+Desktop.ini/src/java/java.zip

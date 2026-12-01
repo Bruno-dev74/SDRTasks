@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<project name="SDRTasks" default="default" basedir=".">
+
+    <description>Builds, tests, and runs the project SDRTasks.</description>
+
+    <import file="nbproject/build-impl.xml"/>
+
+    <target name="executar-testes" depends="compile-test">
+
+        <java classname="org.junit.platform.console.ConsoleLauncher"
+              fork="true"
+              failonerror="true">
+
+            <classpath path="${run.test.classpath}"/>
+
+            <arg value="execute"/>
+            <arg value="--select-class"/>
+            <arg value="decorator.ConclusaoTarefaTest"/>
+            <arg value="--details=tree"/>
+            <arg value="--fail-if-no-tests"/>
+
+        </java>
+
+    </target>
+
+</project>
